@@ -100,7 +100,8 @@ $main_info_names = ['Employee No', 'Employee Name', 'Designation', 'EPF No' , 'N
 
     <div class="payslip">
         <div class="header">
-        
+        <img src="glitz-logo.jpg" alt="Company Logo"
+style="width:70px; height:auto; position:absolute; top:4px; left:10px;">
             <h2><?php echo getVal('EPF Company', $none_cols, $rowData); ?></h2>
             <p style="font-size:11px;">280/1 A, Batagolla Road, Yakkala
                 <p style="font-size:11px;">Gampaha, Sri Lanka</p>
